@@ -8,7 +8,7 @@ Every option below signs in to your own Social Neuron account.
 
 | Assistant | How to add it | Status |
 |---|---|---|
-| Grok Build | Plugin source: [plugins/socialneuron](https://github.com/socialneuron/mcp-server/tree/main/plugins/socialneuron). Install from the repository: `grok plugin install socialneuron/mcp-server#plugins/socialneuron --trust` | Available from the repository. Marketplace listing is in review. |
+| Grok Build | Plugin source: [plugins/socialneuron](https://github.com/socialneuron/mcp-server/tree/main/plugins/socialneuron). Install from the repository: `grok plugin install socialneuron/mcp-server#plugins/socialneuron --trust` | Available from the repository. [Marketplace listing](https://github.com/xai-org/plugin-marketplace/pull/1992) is in review. |
 | ChatGPT | Add as a custom connector in Developer mode with the URL `https://mcp.socialneuron.com/mcp`, then sign in in your browser. | Custom connector. |
 | Claude | Add as a custom connector with the URL `https://mcp.socialneuron.com/mcp`, then sign in in your browser. | Custom connector. Not in the connector directory yet. |
 | Cursor | Use the npm package: add `npx -y @socialneuron/mcp-server` as an MCP server in `.cursor/mcp.json` ([setup](https://github.com/socialneuron/mcp-server#quick-start)). | npm package. |
@@ -24,7 +24,6 @@ The hosted endpoint and the npm package are two ways to reach the same service. 
 |---|---|
 | [mcp-server](https://github.com/socialneuron/mcp-server) | The MCP server, REST API and CLI published as `@socialneuron/mcp-server`, plus the Grok Build plugin under `plugins/socialneuron` |
 | [examples](https://github.com/socialneuron/examples) | Prompt-driven workflow templates to copy and run |
-| [social-neuron-skill](https://github.com/socialneuron/social-neuron-skill) | A skill package for agent hosts that load skills |
 
 ## Licence
 
